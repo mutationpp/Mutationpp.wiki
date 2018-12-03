@@ -1,4 +1,6 @@
-![plasmatron](/uploads/7933ba0596acf8d0ff89d4ad45a3d38e/plasmatron.jpg)
+# UTOPIAE ESR Exercise
+
+This exercise was created for the UTOPIAE ESR Training program which took place at the University of Strathclyde in Glasgow, UK in February, 2018.
 
 ## Overview
 In this exercise you will learn
