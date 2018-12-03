@@ -4,7 +4,7 @@ This page is under development...
 - [1. Overview of the Mutation++ testing framework](#1-overview-of-the-mutation-testing-framework)
   - [1.1 Catch](#11-catch)
   - [1.2 CTest](#12-ctest)
-  - [1.3 Continuous integration with GitLab](#13-continuous-integration-with-gitlab)
+  - [1.3 Continuous integration with TravisCI](#13-continuous-integration-with-travis-ci)
 - [2. Running the tests](#2-running-the-tests)
   - [2.1 Compile tests](#21-compile-tests)
   - [2.2 Using CTest](#22-using-ctest)
@@ -20,7 +20,7 @@ This page is under development...
 
 Testing is an integral part of the software development process.  This is even more true for collaborative open source projects such as Mutation++ which uses a [continuous delivery system](https://en.wikipedia.org/wiki/Continuous_delivery), in which code is routinely updated, added, and deprecated.  This short guide will walk you through the testing framework used in Mutation++. Whether you are a developer or simply want to use the library as a [black box](https://en.wikipedia.org/wiki/Black_box), this guide will help you understand how tests are written and run.  For developers wishing to merge their code into main repository, you must follow these guidelines before any merge request is accepted.
 
-The testing framework is composed of 3 main parts: the [Catch C++ unit testing library](https://github.com/philsquared/Catch), the CMake testing framework [CTest](https://cmake.org/Wiki/CMake/Testing_With_CTest), and finally [continuous integration using GitLab](https://sync.vki.ac.be/help/ci/README.md).  How each of these pieces fit into the Mutation++ testing framework is presented in the following subsections.
+The testing framework is composed of 3 main parts: the [Catch C++ unit testing library](https://github.com/philsquared/Catch), the CMake testing framework [CTest](https://cmake.org/Wiki/CMake/Testing_With_CTest), and finally continuous integration using Travis CI](https://travis-ci.org/).  How each of these pieces fit into the Mutation++ testing framework is presented in the following subsections.
 
 ## 1.1 Catch
 Catch is a single header C++ testing framework, designed to simplify writing C++ unit tests.  As a single header library, it provides an advantage over larger libraries in that it does not place any additional dependencies on Mutation++.  Catch represents the front line in the Mutation++ testing framework.  All unit and regression tests are implemented using the Catch macros.  Writing new tests using Catch is demonstrated in [section 3.2](#32-unit-tests).
@@ -28,8 +28,8 @@ Catch is a single header C++ testing framework, designed to simplify writing C++
 ## 1.2 CTest
 CTest is the testing framework tool provided by the [CMake build environment](https://cmake.org).  CMake is an open-source cross-platform family of tools for building and deploying software and is used to generate the appropriate build files when [compiling and installing](installation-guide) Mutation++.  CTest provides an additional capability to run a range of tests, configured for the particular system that Mutation++ is installed on.  It is used to combine the unit and regression tests with other types of tests in Mutation++ into a single, coherent framework.
 
-## 1.3 Continuous integration with GitLab
-Finally, GitLab provides the ability to perform continuous integration (CI) using its CI framework.  This is the last piece of the Mutation++ testing puzzle.  Whenever a merge request is submitted, the CI framework in GitLab builds and runs the full test suite on a number of operating systems using multiple build configurations.  If the CI fails at any point during this process, a merge request cannot be accepted, thus preserving the stability of the master branch.  This is a crucial component of continuous delivery.  Of course, if something is not tested, then this process may still fail to catch bugs or other unintended consequences as they arise.  It is therefore up to developers and merge request reviewers to ensure that new code is properly tested before merging.
+## 1.3 Continuous integration with Travis CI
+Finally, Travis CI provides the ability to perform continuous integration (CI)..  This is the last piece of the Mutation++ testing puzzle.  Whenever a merge request is submitted, full test suite is run on a number of operating systems using multiple build configurations.  If the CI fails at any point during this process, a merge request cannot be accepted, thus preserving the stability of the master branch.  This is a crucial component of continuous delivery.  Of course, if something is not tested, then this process may still fail to catch bugs or other unintended consequences as they arise.  It is therefore up to developers and merge request reviewers to ensure that new code is properly tested before merging.
 
 # 2. Running the tests 
 [(TOC)](#table-of-contents)
