@@ -21,4 +21,4 @@ To keep your fork in sync with the upstream repository, define an `upstream` rem
 
 ## Submitting Modifications to the Central Repository
 
-When you deem it is time to have your changes merged back into the central repository, submit a [merge request](https://docs.gitlab.com/ce/gitlab-basics/add-merge-request.html). Your code will be reviewed and you will get feedback on your work. Code which fails to pass tests will not be merged.
+When you deem it is time to have your changes merged back into the central repository, submit a [pull request](https://help.github.com/articles/about-pull-requests/). Your code will be reviewed and you will get feedback on your work. Code which fails to pass tests will not be merged.
