@@ -16,7 +16,7 @@ On macOS, make sure that CMake is installed with command line support activated.
 The source code and databases may be downloaded from the Git repository using the following command on the command line, which should be run from the parent directory in which you wish to place the Mutation++ library.
 
 ```
-git clone https://sync.vki.ac.be/mpp/mutationpp.git mutation++
+git clone https://github.com/mutationpp/Mutationpp.git
 ```
 
 ## Install
